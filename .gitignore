@@ -1,0 +1,60 @@
+# Laravel specific
+/node_modules
+/public/hot
+/public/build
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+
+# IDE specific
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+.phpactor.json
+
+# OS specific
+.DS_Store
+Thumbs.db
+*.log
+
+# Database
+/database/database.sqlite
+/database/*.sqlite
+/database/*.sqlite-journal
+
+# Cache and temporary files
+/.phpunit.cache
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
+
+# Uploaded files (optional - uncomment if you don't want to track uploads)
+# /public/foodimage/*
+# /public/categoryimage/*
+# !/public/foodimage/.gitignore
+# !/public/categoryimage/.gitignore
+
+# Documentation files (keeping these for now)
+# DESIGN_SYSTEM.md
+# FIX_SUMMARY.md
+# FRONTEND_TRANSFORMATION_SUMMARY.md
+# SESSION_FIX_INSTRUCTIONS.md
